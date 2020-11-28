@@ -10,4 +10,4 @@ Check out this links for more details on the process.
 * [Enemies](https://github.com/jonflores1093/SlaughterHouse/wiki/Enemies)
 * [Areas](https://github.com/jonflores1093/SlaughterHouse/wiki/Areas)
 * [Bubble Diagram](https://github.com/jonflores1093/SlaughterHouse/wiki/Bubble-Diagram)
-* [Topdown Map](https://github.com/jonflores1093/SlaughterHouse/wiki/Topdown-Map
+* [Topdown Map](https://github.com/jonflores1093/SlaughterHouse/wiki/Topdown-Maps)
