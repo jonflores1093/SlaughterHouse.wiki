@@ -1,4 +1,4 @@
-[Metrics Explanation Video]()
+[Metrics Explanation Video](https://youtu.be/TihnevuqKJE)
 
 1. How many Quake units tall and wide is your player?
 > Player is 0.5 unit high and 0.5 unit wide.
