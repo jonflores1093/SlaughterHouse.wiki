@@ -11,3 +11,4 @@ Check out this links for more details on the process.
 * [Areas](https://github.com/jonflores1093/SlaughterHouse/wiki/Areas)
 * [Bubble Diagram](https://github.com/jonflores1093/SlaughterHouse/wiki/Bubble-Diagram)
 * [Topdown Map](https://github.com/jonflores1093/SlaughterHouse/wiki/Topdown-Maps)
+* [Metrics](https://github.com/jonflores1093/SlaughterHouse/wiki/Metrics)
