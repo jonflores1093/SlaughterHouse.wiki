@@ -1,1 +1,1 @@
-[This video](https://youtu.be/CgqE9HrsLOU)explains the thought process of how slaughterhouse singleplayer map will be played out. I also explain some things that will probably be added in the final build as well as some walls I ran into while doing the greyboxing.
+[This video](https://youtu.be/CgqE9HrsLOU) explains the thought process of how slaughterhouse singleplayer map will be played out. I also explain some things that will probably be added in the final build as well as some walls I ran into while doing the greyboxing.
