@@ -1,1 +1,1 @@
-1
+[In this video, ](https://youtu.be/Pp7Uym1r_cs)I walk you through the process of completing the map. I also go into details on how some of the enemies spawn as well as how the keys spawn in the map. I decided not to put the textures in yet so that the viewers can see what it looks like before some minor changes(if needed). There will be another update video on the finished map so that the viewers can see what might have changed and what were kept in the final product. 
