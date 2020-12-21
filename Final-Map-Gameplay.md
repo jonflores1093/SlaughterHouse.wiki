@@ -4,4 +4,4 @@ This map took me quite some time to make and I feel like it was a great accompli
 
 ### Video
 
-[This video](a) is the final gameplay of the map. I go through what the changes were made and how to progress through the map. 
+[This video](https://youtu.be/RDncUTkqe-s) is the final gameplay of the map. I go through what the changes were made and how to progress through the map. 
