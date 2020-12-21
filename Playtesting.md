@@ -17,4 +17,4 @@ Taking these into consideration, I decided to adjust some things accordingly and
 * I wanted to punish the player for not picking up the ammo and armor in the beginning of the room, that is why the enemies overwhelm the player in the first encounter.
 * I tested out with having one special enemy, but it made the map to easy and short so I wanted it to be a bit harder for the player since the map is short. I might test it out again to see if adding a different enemy will help with keeping the map a bit longer, but for now I will keep it in and see how the next play test will be with it.
 
-To see the full data on the responses, you can check out this [full data.](https://forms.office.com/Pages/AnalysisPage.aspx?id=iPI-JJl3_E6v9f3k4_HJjSJoF5jAFV1Fse08Db99BcxUNzM4NTRJWUhaTjk1NVUwVFIzNDdTOUFQSi4u&AnalyzerToken=H3yAr9XRGAZeo8RuoDSk4HojxafJ55jd) link. 
+To see the full data on the responses, you can check out this [full data](https://forms.office.com/Pages/AnalysisPage.aspx?id=iPI-JJl3_E6v9f3k4_HJjSJoF5jAFV1Fse08Db99BcxUNzM4NTRJWUhaTjk1NVUwVFIzNDdTOUFQSi4u&AnalyzerToken=H3yAr9XRGAZeo8RuoDSk4HojxafJ55jd) link. 
