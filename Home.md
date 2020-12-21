@@ -15,3 +15,4 @@ Check out this links for more details on the process.
 * [Greyboxing](https://github.com/jonflores1093/SlaughterHouse/wiki/Greyboxing)
 * [Lighting and Textures](https://github.com/jonflores1093/SlaughterHouse/wiki/Lighting-and-Textures)
 * [Playtesting](https://github.com/jonflores1093/SlaughterHouse/wiki/Playtesting)
+* [Final Gameplay Walkthrough](https://github.com/jonflores1093/SlaughterHouse/wiki/Final-Map-Gameplay)
