@@ -13,3 +13,5 @@ Check out this links for more details on the process.
 * [Topdown Map](https://github.com/jonflores1093/SlaughterHouse/wiki/Topdown-Maps)
 * [Metrics](https://github.com/jonflores1093/SlaughterHouse/wiki/Metrics)
 * [Greyboxing](https://github.com/jonflores1093/SlaughterHouse/wiki/Greyboxing)
+* [Lighting and Textures](https://github.com/jonflores1093/SlaughterHouse/wiki/Lighting-and-Textures)
+* [Playtesting](https://github.com/jonflores1093/SlaughterHouse/wiki/Playtesting)
